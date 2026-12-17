@@ -64,6 +64,7 @@ QueretaRock/
 5. Abre una vez `http://localhost/Proyecto_Final/QueretaRock/backend/products/importProducts.php` para cargar el catálogo desde `products.json`.
 6. Entra a `http://localhost/Proyecto_Final/QueretaRock/`.
 
-## Autor
+## Autores
 
-Alejandro Peralta Hernández — carrera de Software, UAQ.
+- Alejandro Peralta Hernández — carrera de Software, UAQ.
+- Raúl Isaac Balderas García
